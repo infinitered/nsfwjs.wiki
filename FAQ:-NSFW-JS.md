@@ -63,3 +63,7 @@ const imageToInput = (image, numChannels) => {
  console.log(predictions)
     })()
 ```
+
+## Does this model work with React Native?
+
+Yes!  A proof of concept can be found here: https://shift.infinite.red/nsfw-js-for-react-native-a37c9ba45fe9
