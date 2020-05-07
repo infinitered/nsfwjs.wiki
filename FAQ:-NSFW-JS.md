@@ -67,3 +67,7 @@ const imageToInput = (image, numChannels) => {
 ## Does this model work with React Native?
 
 Yes!  A proof of concept can be found here: https://shift.infinite.red/nsfw-js-for-react-native-a37c9ba45fe9
+
+## Where can I learn more about AI/Machine Learning?
+
+We have a free [AI Demystified mini-course](https://academy.infinite.red/p/ai-demystified-free-5-day-mini-course), a [Beginning Machine Learning with TensorFlow.js course](https://academy.infinite.red/p/beginning-machine-learning-with-tensorflow-js), and a Kickstarter for a [Intro to Facial Machine Learning in Javascript course](https://www.kickstarter.com/projects/gant/intro-to-facial-machine-learning-in-javascript)
